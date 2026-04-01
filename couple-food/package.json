@@ -1,0 +1,9 @@
+{
+  "name": "couple-food",
+  "version": "1.0.0",
+  "description": "情侣点餐助手 - 解决今天吃什么的问题",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000"
+  }
+}

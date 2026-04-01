@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今天吃什么 - 情侣点餐助手</title>
+    <meta name="description" content="解决今天吃什么的神器，情侣必备">
+    <!-- 微信分享优化 -->
+    <meta property="og:title" content="今天吃什么 - 情侣点餐助手">
+    <meta property="og:description" content="快来一起决定今天吃什么吧！">
+    <meta property="og:type" content="website">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * { font-family: 'Noto Sans SC', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <div class="max-w-md mx-auto min-h-screen gradient-bg flex flex-col items-center justify-center p-6">
+        <div class="text-center mb-8">
+            <div class="text-6xl mb-4">🍜💕</div>
+            <h1 class="text-3xl font-bold text-white mb-2">今天吃什么</h1>
+            <p class="text-white/80">情侣点餐助手</p>
+        </div>
+
+        <div class="w-full bg-white rounded-2xl p-6 text-center">
+            <p class="text-gray-600 mb-4">TA 邀请你一起点餐</p>
+            <a id="join-link" href="./" class="block w-full gradient-bg text-white py-4 rounded-xl font-medium">
+                点击进入
+            </a>
+        </div>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const roomCode = urlParams.get('room');
+        if (roomCode) {
+            document.getElementById('join-link').href = './?room=' + roomCode;
+        }
+    </script>
+</body>
+</html>
